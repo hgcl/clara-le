@@ -23,7 +23,7 @@
           "prep": "crushed"
         },
         { "value": 8, "type": "cm", "name": "ginger", "prep": "crushed" },
-        { "value": 4, "type": "", "name": "green chillies", "prep": "chopped" },
+        { "value": 3, "type": "", "name": "green chillies", "prep": "chopped" },
         { "value": 4, "type": "tbsp", "name": "ghee (or oil)" },
 
         {
@@ -38,7 +38,7 @@
           "name": "coriander seeds",
           "prep": "slightly crushed"
         },
-        { "value": 4, "type": "", "name": "cloves" },
+        { "value": 3, "type": "", "name": "cloves" },
 
         { "value": 2, "type": "", "name": "red onion", "prep": "diced" },
         [
