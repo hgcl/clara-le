@@ -7,25 +7,49 @@
   "duration": "80",
   "ingredients": [
     {
-      "ingTitle": "",
+      "ingTitle": "Ginger",
       "ingMand": [
-        { "value": 1, "type": "kg", "name": "young ginger roots" },
-        { "value": 1, "type": "tsp", "name": "salt" },
-        { "value": 760, "type": "g", "name": "rice vinegar" },
-        { "value": 400, "type": "g", "name": "sugar" }
+        { "value": 230, "type": "g", "name": "young ginger roots" },
+        { "value": 1, "type": "tsp", "name": "salt" }
+      ],
+      "ingOpt": []
+    },
+    {
+      "ingTitle": "Sweet vinegar (amazu)",
+      "ingMand": [
+        { "value": 240, "type": "g", "name": "rice vinegar" },
+        { "value": [100, 150], "type": "g", "name": "sugar" },
+        { "value": 0.5, "type": "tsp", "name": "salt" }
       ],
       "ingOpt": []
     }
   ],
   "instructions": [
     {
-      "insTitle": "",
+      "insTitle": "Prepare the ginger",
       "insSteps": [
-        "Wash the young ginger root and scrape off any brown spots with a spoon. Then scrape off all the skin with a scraper or peel the ginger by hand.",
-        "Slice the ginger thinly and salt the slices. Leave salted ginger slices in a bowl for about 1 hour.",
-        "Dry the ginger slices with paper towels and put them in a sterilized, heat-resistant container or jar.",
-        "Mix the rice vinegar and sugar in a pan and bring to a boil until the strong vinegar aroma has evaporated.",
-        "Pour the hot vinegar and sugar mixture over the ginger slices. Let the mixture cool down, remove the liquid excess (the ginger should just be kept wet) and store in the fridge. The pickled ginger should change its color to light pink; if you are using old ginger, it might not turn pink naturally."
+        "Using a knife (you can also use the back of the knife or a spoon), scrape off the brown spots and thin skin of 227 g young ginger.",
+        "Using a peeler, thinly slice the ginger. You can also use a mandoline. I prefer to use a peeler as it slices very thinly. When you can‘t slice the ginger anymore with the peeler/mandoline, use the knife to slice the rest thinly.",
+        "Sprinkle kosher salt on the ginger slices and set aside for 5 minutes. The salt helps remove the moisture from the ginger so it can better absorb the pickling solution.",
+        "Meanwhile, bring a medium pot of water to a boil. Once boiling, blanch the thinly sliced ginger for 1–2 minutes. If you want to keep it spicy, take it out after 1½ minutes. Tip: If you are using regular ginger (not young ginger), blanch it for 2–3 minutes to remove the extra spiciness.",
+        "Drain the ginger slices in a sieve. Let them cool slightly so you can handle them with your hands.",
+        "With your clean hands, spread out the slices in a single layer over a large Japanese bamboo sieve (called bonzaru 盆ざる) or paper towel/wire rack. Set aside until it‘s completely cooled and dried out a bit more.",
+        "Once cooled, squeeze the liquid from the ginger slices and put them in a sterilized airtight jar."
+      ]
+    },
+    {
+      "insTitle": "Make the sweet vinegar (amazu)",
+      "insSteps": [
+        "In a small saucepan, add the rice vinegar (unseasoned), sugar, and kosher salt. Do not use less sugar than specified because the ginger will not preserve well. If you prefer the taste of store-bought sushi ginger, use the higher measurement of sugar indicated.",
+        "Mix and bring it to a boil on medium heat. Cook the vinegar mixture until the strong vinegar smell has evaporated and the sugar has completely dissolved.",
+        "Remove from the heat and let it cool slightly because the just-boiled liquid could break the glass jar. Pour the hot vinegar mixture into the jar with the ginger slices. Using clean chopsticks (or any utensil), mix it well together. Close the lid, let it cool completely, and refrigerate.",
+        "After 4 hours or so, the ginger will turn slightly pink (see the photo below). I recommend waiting until the following day or a few more days to enjoy."
+      ]
+    },
+    {
+      "insTitle": "Store",
+      "insSteps": [
+        "Keep the pickled ginger in an airtight container and store in the refrigerator for up to one year. Always use clean utensils to remove the pickled ginger from the jar to avoid contamination and to help them keep for a long time."
       ]
     }
   ],
@@ -33,5 +57,5 @@
     "Tip 1: Young ginger is harvested and sold in early summer. It has a mild ginger flavor and a fine fleshy texture that is tender, unlike matured ginger usually used for cooking. Look for ginger with the pinkish tips, which will make the pickled ginger naturally pink. (Some of the commercially produced and sold pickled ginger is artificially dyed.) You can find young pinkish ginger in Asian grocery stores.",
     "Tip 2: Cover the jar and store it in the refrigerator, where it will last for up to one year."
   ],
-  "sourceUrl": "https://www.thespruceeats.com/pickled-ginger-2031497"
+  "sourceUrl": "https://www.justonecookbook.com/pickled-ginger/"
 }
