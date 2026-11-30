@@ -1,0 +1,44 @@
+{
+  "title": "Gratinée des vieux cabinotiers",
+  "date": "2026-11-30",
+  "lang": "en",
+  "dataTag": ["main", "fall", "winter"],
+  "intro": "",
+  "duration": "",
+  "ingredients": [
+    {
+      "ingTitle": "",
+      "ingMand": [
+        { "value": 300, "type": "g", "name": "onion", "prep": "thinly sliced" },
+        {
+          "value": 300,
+          "type": "g",
+          "name": "Gruyère (or equivalent hard aged cheese)",
+          "prep": "cut into strips"
+        },
+        { "value": 1, "type": "L", "name": "chicken broth" },
+        { "value": 1, "type": "", "name": "old baguette (or other bread)" },
+        { "value": 50, "type": "g", "name": "butter" },
+        { "value": 50, "type": "g", "name": "flour" }
+      ],
+      "ingOpt": []
+    }
+  ],
+  "instructions": [
+    {
+      "insTitle": "",
+      "insSteps": [
+        "Melt the butter in a pan, add the flour and quickly mix. Cook the mixture for a few minutes to make a roux.",
+        "Add the sliced ​​onions and sauté until golden brown.",
+        "Pour in the broth and let it cook for 15 minutes.",
+        "Preheat the oven to 200 °C.",
+        "Line the bottom of the gratin dish with one layer of slices of bread.",
+        "Cover the bread with strips of cheese.",
+        "Pour the onion soup over the top, then add another layer of cheese.",
+        "Bake for 15 minutes, until the cheese has browned and formed a crust."
+      ]
+    }
+  ],
+  "notes": [],
+  "sourceUrl": "https://www.marmiteag.ch/Gratinee-des-vieux-cabinotiers"
+}
