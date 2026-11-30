@@ -1,0 +1,54 @@
+{
+  "title": "Pâte et gelée de coings",
+  "date": "2026-11-30",
+  "lang": "fr",
+  "dataTag": ["dessert", "preserve", "fall"],
+  "intro": "",
+  "duration": "",
+  "ingredients": [
+    {
+      "ingTitle": "Pâte de coings",
+      "ingMand": [
+        { "value": 6, "type": "", "name": "coings" },
+        "Sucre (même poids que celui de la purée de coings obtenue)",
+        { "value": 1, "type": "", "name": "citron" }
+      ],
+      "ingOpt": []
+    },
+    {
+      "ingTitle": "Gelée de coings",
+      "ingMand": [
+        "Jus de coings",
+        "800 g de sucre par litre de jus de coings obtenu",
+        { "value": 1, "type": "", "name": "citron" }
+      ],
+      "ingOpt": []
+    }
+  ],
+  "instructions": [
+    {
+      "insTitle": "Pâte de coings",
+      "insSteps": [
+        "Lavez et brossez soigneusement les coings pour retirer leur duvet. Pelez-les, coupez-les en quartiers et retirez les trognons et les pépins.",
+        "Mettez les pelures, les trognons et les pépins dans une grande casserole, couvrez-les d'eau et laissez cuire jusqu'à ce qu'ils soient bien ramollis. Filtrez soigneusement pour récupérer le jus.",
+        "Faites cuire les quartiers de coings dans ce jus, à petit bouillon, jusqu'à ce qu'ils soient tendres. Égouttez-les puis passez-les au moulin à légumes pour obtenir une purée fine. Réservez le jus de cuisson pour préparer votre gelée.",
+        "Pesez la purée obtenue et ajoutez le même poids de sucre (par exemple, 500 g de sucre pour 500 g de purée), ainsi que le jus du citron.",
+        "Étalez la pâte encore chaude sur une plaque ou un plateau légèrement huilé, en une couche régulière.",
+        "Laissez sécher à l'air libre pendant une quinzaine de jours environ, dans un endroit sec, propre et bien aéré, à l'abri de la poussière et des insectes. Retournez la pâte lorsqu'elle est suffisamment ferme. Le temps de séchage dépend de son épaisseur et de l'humidité ambiante.",
+        "Quand elle ne colle presque plus et se découpe facilement, détaillez-la en carrés, en bâtonnets ou en losanges. Si des moisissures apparaissent pendant le séchage, jetez-la.",
+        "Conservez-la dans une boîte hermétique, en séparant les couches avec du papier cuisson, de préférence au réfrigérateur."
+      ]
+    },
+    {
+      "insTitle": "Gelée de coings",
+      "insSteps": [
+        "Mesurez la quantité de jus obtenue suite à la première recette et versez-la dans une bassine à confiture (ou une sauteuse). Ajoutez 800 g de sucre par litre de jus, ainsi que le jus du citron. Portez à ébullition et laissez cuire à feu vif en remuant régulièrement. Écumez si nécessaire.",
+        "Comptez jusqu'à 30 minutes environ, mais surveillez surtout la consistance. La gelée est prête lorsqu'elle fait la nappe : en s'écoulant de l'écumoire, elle forme une ligne continue plutôt que des gouttes séparées.",
+        "Vous pouvez aussi déposer une goutte de gelée sur une assiette froide. Si elle se fige en refroidissant, c'est bon !",
+        "Versez immédiatement la gelée dans des pots propres et préalablement stérilisés, puis fermez-les. Laissez refroidir avant de les ranger dans un endroit frais, sec et à l'abri de la lumière."
+      ]
+    }
+  ],
+  "notes": [],
+  "sourceUrl": "https://www.papillesetpupilles.fr/2005/11/pte-de-coings.html/"
+}
