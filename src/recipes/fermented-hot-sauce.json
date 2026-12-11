@@ -1,0 +1,31 @@
+{
+  "title": "Fermented hot sauce",
+  "date": "2026-12-11",
+  "lang": "en",
+  "dataTag": ["preserve", "spring", "summer", "fall", "winter"],
+  "intro": "",
+  "duration": "30",
+  "ingredients": [
+    {
+      "ingTitle": "",
+      "ingMand": ["Chili pepper", "Water", "Salt (3.5 % of water)"],
+      "ingOpt": ["Onion", "Garlic", "Bell pepper", "Fresh herbs", "Vinegar"]
+    }
+  ],
+  "instructions": [
+    {
+      "insTitle": "",
+      "insSteps": [
+        "Clean and roughly chop the chili peppers and add them to a jar. Do the same for any other ingredients you might want to add to your hot sauce (e.g. onion, garlic, bell pepper, herbs).",
+        "Tare the jar, and barely cover the vegetables with water.",
+        "Add 3.5 % of the weight of water in salt. For example, 35 g salt for 1000 g water.",
+        "Add a weight on top of the vegetables to keep them submerged. Tightly close the jar.",
+        "Ferment for 2–3 weeks in a dark room.",
+        "When the ideal acidity has been reached, blend everything together. You can add more vinegar if you want it to keep for longer.",
+        "Store in the fridge."
+      ]
+    }
+  ],
+  "notes": [],
+  "sourceUrl": ""
+}
