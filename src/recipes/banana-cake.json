@@ -16,18 +16,18 @@
           "name": "butter",
           "prep": "or sub with half butter, half neutral oil for extra moisture"
         },
-        { "value": 100, "type": "g", "name": "sugar" },
+        { "value": 80, "type": "g", "name": "sugar" },
         { "value": 2, "type": "", "name": "eggs" },
         { "value": 200, "type": "g", "name": "flour" },
         { "value": 8, "type": "g", "name": "vanilla powder" },
-        { "value": 4, "type": "g", "name": "baking powder" },
+        { "value": 1, "type": "bag", "name": "baking powder" },
         { "value": 0.5, "type": "tsp", "name": "coarse salt" },
         { "value": 1, "type": "tsp", "name": "cinnamon" }
       ],
       "ingOpt": [
         {
-          "value": 0.5,
-          "type": "cup",
+          "value": 80,
+          "type": "g",
           "name": "sour cream, yogurt or buttermilk"
         }
       ]
